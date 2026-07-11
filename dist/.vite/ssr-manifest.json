@@ -1,0 +1,845 @@
+{
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/make-built-in.js?commonjs-module": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/new-promise-capability.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/object-define-properties.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/object-define-property.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/object-get-own-property-descriptor.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/object-get-own-property-names.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/object-get-own-property-symbols.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/object-property-is-enumerable.js?commonjs-exports": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/core-js/internals/shared-store.js?commonjs-module": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/performance-now/lib/performance-now.js?commonjs-module": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/prop-types/index.js?commonjs-module": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/raf/index.js?commonjs-module": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react-dom/client.js?commonjs-exports": [
+    "/assets/client-becmm3j1.js"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react-dom/index.js?commonjs-module": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react/cjs/react.production.min.js?commonjs-exports": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react/index.js?commonjs-module": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/react/jsx-runtime.js?commonjs-module": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/scheduler/cjs/scheduler.production.min.js?commonjs-exports": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000/home/castro_war/Downloads/rpg-master-fix/Rpg-MASTER/node_modules/scheduler/index.js?commonjs-module": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000commonjsHelpers.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000vite/modulepreload-polyfill.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "\u0000vite/preload-helper.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "index.html": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/@babel/runtime/helpers/esm/defineProperty.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/@babel/runtime/helpers/esm/toPrimitive.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/@babel/runtime/helpers/esm/toPropertyKey.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/@babel/runtime/helpers/esm/typeof.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/@remix-run/router/dist/router.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/adapters/adapters.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/adapters/fetch.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/adapters/xhr.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/axios.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/cancel/CancelToken.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/cancel/CanceledError.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/cancel/isCancel.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/Axios.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/AxiosError.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/AxiosHeaders.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/InterceptorManager.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/buildFullPath.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/dispatchRequest.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/mergeConfig.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/settle.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/core/transformData.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/defaults/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/defaults/transitional.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/env/data.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/AxiosURLSearchParams.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/HttpStatusCode.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/bind.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/buildURL.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/combineURLs.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/composeSignals.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/cookies.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/formDataToJSON.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/isAbsoluteURL.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/isAxiosError.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/isURLSameOrigin.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/null.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/parseHeaders.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/parseProtocol.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/progressEventReducer.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/resolveConfig.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/speedometer.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/spread.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/throttle.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/toFormData.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/toURLEncodedForm.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/trackStream.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/helpers/validator.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/platform/browser/classes/Blob.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/platform/browser/classes/FormData.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/platform/browser/classes/URLSearchParams.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/platform/browser/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/platform/common/utils.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/platform/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/axios/lib/utils.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/canvg/lib/index.es.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/a-callable.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/a-constructor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/a-possible-prototype.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/add-to-unscopables.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/advance-string-index.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/an-instance.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/an-object.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/array-includes.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/array-method-is-strict.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/array-reduce.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/array-slice.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/check-correctness-of-iteration.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/classof-raw.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/classof.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/copy-constructor-properties.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/correct-is-regexp-logic.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/correct-prototype-getter.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/create-iter-result-object.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/create-non-enumerable-property.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/create-property-descriptor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/define-built-in-accessor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/define-built-in.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/define-global-property.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/descriptors.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/document-create-element.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/dom-iterables.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/dom-token-list-prototype.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/enum-bug-keys.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment-is-ios-pebble.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment-is-ios.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment-is-node.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment-is-webos-webkit.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment-user-agent.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment-v8-version.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/environment.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/export.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/fails.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/fix-regexp-well-known-symbol-logic.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-apply.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-bind-context.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-bind-native.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-call.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-name.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-uncurry-this-accessor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-uncurry-this-clause.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/function-uncurry-this.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/get-built-in.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/get-iterator-method.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/get-iterator.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/get-method.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/get-substitution.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/global-this.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/has-own-property.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/hidden-keys.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/host-report-errors.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/html.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/ie8-dom-define.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/indexed-object.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/inspect-source.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/internal-state.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-array-iterator-method.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-array.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-callable.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-constructor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-forced.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-null-or-undefined.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-object.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-possible-prototype.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-regexp.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/is-symbol.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/iterate.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/iterator-close.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/iterator-create-constructor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/iterator-define.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/iterators-core.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/iterators.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/length-of-array-like.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/make-built-in.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/math-trunc.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/microtask.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/new-promise-capability.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/not-a-regexp.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-create.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-define-properties.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-define-property.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-get-own-property-descriptor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-get-own-property-names.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-get-own-property-symbols.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-get-prototype-of.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-is-prototype-of.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-keys-internal.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-keys.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-property-is-enumerable.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/object-set-prototype-of.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/ordinary-to-primitive.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/own-keys.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/perform.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/promise-constructor-detection.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/promise-native-constructor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/promise-resolve.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/promise-statics-incorrect-iteration.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/queue.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-exec-abstract.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-exec.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-flags.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-get-flags.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-sticky-helpers.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-unsupported-dot-all.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/regexp-unsupported-ncg.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/require-object-coercible.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/safe-get-built-in.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/set-species.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/set-to-string-tag.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/shared-key.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/shared-store.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/shared.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/species-constructor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/string-multibyte.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/string-trim-forced.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/string-trim.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/symbol-constructor-detection.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/task.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-absolute-index.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-indexed-object.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-integer-or-infinity.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-length.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-object.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-primitive.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-property-key.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-string-tag-support.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/to-string.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/try-to-string.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/uid.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/use-symbol-as-uid.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/v8-prototype-define-bug.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/validate-arguments-length.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/weak-map-basic-detection.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/well-known-symbol.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/internals/whitespaces.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.array.index-of.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.array.iterator.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.array.reduce.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.array.reverse.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.promise.all.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.promise.catch.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.promise.constructor.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.promise.race.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.promise.reject.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.promise.resolve.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.regexp.exec.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.regexp.to-string.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.ends-with.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.includes.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.match.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.replace.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.split.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.starts-with.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/es.string.trim.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/core-js/modules/web.dom-collections.iterator.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/dompurify/dist/purify.es.js": [
+    "/assets/purify.es-a-CayzAK.js"
+  ],
+  "node_modules/fflate/esm/browser.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/html2canvas/dist/html2canvas.esm.js": [
+    "/assets/html2canvas.esm-CBrSDip1.js"
+  ],
+  "node_modules/jspdf/dist/jspdf.es.min.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/performance-now/lib/performance-now.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/prop-types/factoryWithThrowingShims.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/prop-types/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/prop-types/lib/ReactPropTypesSecret.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/raf/index.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/react-dom/cjs/react-dom.production.min.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react-dom/client.js": [
+    "/assets/client-becmm3j1.js"
+  ],
+  "node_modules/react-dom/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react-helmet-async/lib/index.module.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react-router-dom/dist/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react-router/dist/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react/cjs/react-jsx-runtime.production.min.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react/cjs/react.production.min.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/react/jsx-runtime.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/rgbcolor/index.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/scheduler/cjs/scheduler.production.min.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/scheduler/index.js": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/stackblur-canvas/dist/stackblur-es.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/svg-pathdata/lib/SVGPathData.module.js": [
+    "/assets/index.es-BpOzW0Fg.js"
+  ],
+  "node_modules/vite-react-ssg/dist/index.mjs": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.BhGKpaqQ.mjs": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.C6pK7rvr.mjs": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.DTTf7HZy.mjs": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/App.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/components/Criacao.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/components/Footer.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/components/Header.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/components/information.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/components/informationraces.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/index.css": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/main.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/pages/Contact.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/pages/Criar.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/pages/Home.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/pages/Info.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ],
+  "src/pages/PrivacyPolicy.jsx": [
+    "/assets/icons8-dragão-16-CiIO6o6n.png"
+  ]
+}
